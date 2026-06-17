@@ -1,0 +1,87 @@
+// ─── Variables y resets globales ──────────────────────────────────────────────
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body {
+  font-family: 'Inter', 'Roboto', sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  background-color: #F9FBF9;
+  color: #1A1A1A;
+}
+
+// ─── Scrollbar personalizada ──────────────────────────────────────────────────
+::-webkit-scrollbar { width: 6px; height: 6px; }
+::-webkit-scrollbar-track { background: #F1F8E9; }
+::-webkit-scrollbar-thumb { background: #A5D6A7; border-radius: 3px; }
+::-webkit-scrollbar-thumb:hover { background: #2E7D32; }
+
+// ─── Utilidades globales ──────────────────────────────────────────────────────
+.font-weight-semibold { font-weight: 600 !important; }
+.text-truncate-2 {
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+// ─── Page header estándar ─────────────────────────────────────────────────────
+.page-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 24px;
+  padding-bottom: 16px;
+  border-bottom: 2px solid #E8F5E9;
+
+  .page-title {
+    font-size: 22px;
+    font-weight: 700;
+    color: #1B5E20;
+  }
+  .page-subtitle {
+    font-size: 13px;
+    color: #666;
+    margin-top: 2px;
+  }
+}
+
+// ─── KPI Card ─────────────────────────────────────────────────────────────────
+.kpi-card {
+  border-left: 4px solid #1B5E20 !important;
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+
+  &:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 24px rgba(27, 94, 32, 0.12) !important;
+  }
+}
+
+// ─── Vuetify table overrides ──────────────────────────────────────────────────
+.v-data-table {
+  .v-data-table__thead th {
+    background-color: #1B5E20 !important;
+    color: #ffffff !important;
+    font-weight: 600 !important;
+    font-size: 13px !important;
+    white-space: nowrap;
+  }
+
+  .v-data-table__tr:nth-child(even) {
+    background-color: #F1F8E9;
+  }
+
+  .v-data-table__tr:hover {
+    background-color: #E8F5E9 !important;
+    cursor: default;
+  }
+}
+
+// ─── Botón primario override ──────────────────────────────────────────────────
+.v-btn--variant-elevated.bg-primary,
+.v-btn.text-primary { transition: all 0.15s ease; }
